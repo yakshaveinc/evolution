@@ -6,3 +6,4 @@ virtualenv --> virtualenvwrapper
 virtualenv --> pipenv
 find --> https://github.com/sharkdp/fd
 grep --> rg
+rg --> fastmod
